@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rem Katana — 3D-First AI Anime R&amp;D Showcase</title>
+  <meta name="description" content="Best takes, measured findings, and full 7-round + facial-acting R&amp;D lineage for Rem Katana: turning a real-life katana stunt into TV-grade anime with Blender, Wan 2.2 Animate, and Illustrious LoRA." />
+  <meta property="og:title" content="Rem Katana — 3D-First AI Anime R&D Showcase" />
+  <meta property="og:description" content="Best takes first, measured data, and full 7-round + facial-acting lineage with a Technical / Plain English switch." />
+  <meta property="og:image" content="media/r7_d.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232563eb'/%3E%3Cpath d='M12 10l10 6-10 6z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Navigation & Technical / Plain English Switch -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>REM KATANA &middot; R&amp;D</span>
+      </a>
+
+      <nav class="topnav" aria-label="Page sections">
+        <a href="#best" id="nav-best">Best Takes</a>
+        <a href="#pipeline" id="nav-arch">Pipeline</a>
+        <a href="#findings" id="nav-data">Findings &amp; Data</a>
+        <a href="#lineage" id="nav-lineage">Full Lineage</a>
+        <a href="#whats-next" id="nav-next">What's Next</a>
+      </nav>
+
+      <div class="controls">
+        <div class="mode-switch" role="tablist" aria-label="Explanation terminology level">
+          <button id="btn-tech" class="active" type="button" role="tab" aria-selected="true">Technical</button>
+          <button id="btn-plain" type="button" role="tab" aria-selected="false">Plain English</button>
+        </div>
+        <button id="loop-btn" class="ctrl-btn" type="button" aria-pressed="true">Loop: On</button>
+        <button id="theme-btn" class="ctrl-btn" type="button">Light / Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="page" id="top">
+
+    <!-- 1. HERO & HEADLINE KPIs -->
+    <header class="hero">
+      <div class="eyebrow" id="c-eyebrow"></div>
+      <h1 id="c-h1"></h1>
+      <p class="hero-lead" id="c-lead"></p>
+      <div class="mode-hint" id="c-mode-hint"></div>
+      <div class="spec-strip" id="c-specs"></div>
+    </header>
+
+    <section class="kpis" id="c-kpis" aria-label="Headline R&D metrics"></section>
+
+    <!-- 2. BEST TAKES SHOWCASE (FIRST & FOREMOST) -->
+    <section class="panel" id="best">
+      <div class="section-head">
+        <div>
+          <div class="kicker" id="best-kicker"></div>
+          <h2 class="section-title" id="best-title"></h2>
+          <p class="section-sub" id="best-sub"></p>
+        </div>
+      </div>
+
+      <div class="hero-takes" id="best-takes-grid"></div>
+
+      <div style="border-top: 1px solid var(--border); padding-top: 18px; display: flex; flex-direction: column; gap: 12px;">
+        <div>
+          <h3 style="margin:0; font-family:var(--display); font-size:18px;" id="ba-title"></h3>
+          <p class="section-sub" style="margin-top:4px; font-size:13.5px;" id="ba-sub"></p>
+        </div>
+        <div class="grid-2" id="best-ba-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. PIPELINE ARCHITECTURE -->
+    <section class="panel" id="pipeline">
+      <div class="section-head">
+        <div>
+          <div class="kicker" id="arch-kicker"></div>
+          <h2 class="section-title" id="arch-title"></h2>
+          <p class="section-sub" id="arch-sub"></p>
+        </div>
+      </div>
+      <div class="arch-compare" id="arch-compare"></div>
+    </section>
+
+    <!-- 4. MEASURED FINDINGS & LESSONS LEARNED -->
+    <section class="panel" id="findings">
+      <div class="section-head">
+        <div>
+          <div class="kicker" id="data-kicker"></div>
+          <h2 class="section-title" id="data-title"></h2>
+          <p class="section-sub" id="data-sub"></p>
+        </div>
+      </div>
+      <div class="charts-grid">
+        <div class="chart-card" id="chart-a"></div>
+        <div class="chart-card" id="chart-b"></div>
+      </div>
+      <div class="lessons-grid" id="lessons-grid"></div>
+    </section>
+
+    <!-- 5. CHRONOLOGICAL LINEAGE -->
+    <section id="lineage" style="display:flex; flex-direction:column; gap:18px;">
+      <div class="section-head">
+        <div>
+          <div class="kicker" id="lineage-kicker"></div>
+          <h2 class="section-title" id="lineage-title"></h2>
+          <p class="section-sub" id="lineage-sub"></p>
+        </div>
+      </div>
+      <div class="lineage-nav" id="lineage-nav" role="navigation" aria-label="Filter by R&D stage"></div>
+      <div class="timeline" id="lineage-timeline"></div>
+    </section>
+
+    <!-- 6. EPILOGUE: WHAT CAME NEXT -->
+    <section class="panel" id="whats-next">
+      <div class="section-head">
+        <div>
+          <div class="kicker" id="next-kicker"></div>
+          <h2 class="section-title" id="next-title"></h2>
+          <p class="section-sub" id="next-sub"></p>
+        </div>
+      </div>
+      <div id="next-video-wrap" style="max-width: 820px;"></div>
+    </section>
+
+    <footer class="site-footer">
+      <div id="foot-l"></div>
+      <div id="foot-r"></div>
+    </footer>
+
+  </main>
+
+  <noscript>
+    <div style="max-width:720px;margin:24px auto;padding:16px;border:1px solid #ccc;font-family:sans-serif;">
+      JavaScript is required to load the interactive Technical / Plain English toggle and lazy-loaded video showcase.
+    </div>
+  </noscript>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
